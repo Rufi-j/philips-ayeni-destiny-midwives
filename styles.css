@@ -1999,3 +1999,8 @@ body.is-ready .hero-anim {
     grid-template-columns: 1fr;
   }
 }
+
+/* Hide Netlify badge */
+#nl-badge-frame {
+  display: none !important;
+}
